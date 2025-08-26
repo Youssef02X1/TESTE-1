@@ -1,0 +1,119 @@
+/* RESET */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #fff; color: #333; }
+
+/* Navigation */
+#side-nav {
+  position: fixed; top: 20px; right: 20px; z-index: 2000;
+}
+#menu-btn {
+  background: #0056b3; color: #fff; border: none;
+  font-size: 24px; padding: 10px; border-radius: 8px;
+  cursor: pointer;
+}
+#menu {
+  display: none; list-style: none; margin-top: 10px;
+  background: #fff; border: 1px solid #ddd;
+  border-radius: 8px; padding: 10px;
+}
+#menu li { margin: 10px 0; }
+#menu a { text-decoration: none; color: #0056b3; font-weight: bold; }
+
+/* Header */
+header {
+  position: relative; height: 80vh; overflow: hidden;
+}
+header video {
+  width: 100%; height: 100%; object-fit: cover;
+}
+header .overlay {
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  display: flex; justify-content: center; align-items: center;
+  background: rgba(0,0,0,0.4);
+}
+header h1 { color: #000000; font-size: 3rem; }
+
+/* Barre bleue */
+.blue-bar {
+  background: #007BFF;
+  height: 150%;              /* Ajuste la hauteur de la barre */
+  width: 100%;                /* Ajuste largeur (80% = pas toute la largeur) */
+  margin: 0 auto;
+  top: 60px;                 /* correspond à la hauteur de l’en-tête */
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;   /* centre le logo */
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  height: 100%;                /* ajuste la taille du logo */
+}
+
+/* Pour éviter que le contenu passe sous l’en-tête + barre */
+main {
+  margin-top: 180px;         
+}
+
+
+.description { 
+text-align: center; background-color: #007BFF; height: 100%; 
+}
+
+
+
+/* Marquee */
+.marquee { overflow: hidden; background: #f8f8f8; padding: 20px 0; }
+.marquee-inner {
+  display: flex; gap: 20px; animation: scroll 20s linear infinite;
+}
+.marquee img { height: 100px; }
+@keyframes scroll {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Produits */
+.products { padding: 50px 20px; text-align: center; }
+.products h2 { color: #0056b3; margin-bottom: 30px; }
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.product { border: 1px solid #ddd; border-radius: 12px; padding: 15px; cursor: pointer; transition: 0.3s; }
+.product:hover { transform: translateY(-5px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.product img { width: 100%; border-radius: 10px; }
+.gallery { display: none; }
+
+/* Formulaire commande */
+.order { padding: 50px 20px; background: #f9f9f9; text-align: center; }
+.order h2 { color: #0056b3; margin-bottom: 20px; }
+form { display: flex; flex-direction: column; gap: 15px; max-width: 400px; margin: auto; }
+form input, form textarea { padding: 10px; border: 1px solid #ccc; border-radius: 8px; }
+form button, #whatsapp-btn {
+  padding: 12px; background: #0056b3; color: #fff; border: none;
+  border-radius: 8px; cursor: pointer; text-decoration: none;
+  text-align: center;
+}
+form button:hover, #whatsapp-btn:hover { background: #004299; }
+
+/* Footer */
+footer { background: #0056b3; color: #fff; text-align: center; padding: 20px; }
+footer a { color: #fff; margin: 0 10px; text-decoration: none; }
+
+/* Modal */
+.modal {
+  display: none; position: fixed; z-index: 3000; left: 0; top: 0;
+  width: 100%; height: 100%; background: rgba(0,0,0,0.6);
+  justify-content: center; align-items: center;
+}
+.modal-content {
+  background: #fff; padding: 20px; border-radius: 12px;
+  max-width: 800px; width: 90%; text-align: center; position: relative;
+}
+.modal-gallery { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.modal-gallery img { width: 45%; border-radius: 10px; }
+.close { position: absolute; top: 10px; right: 15px; font-size: 28px; cursor: pointer; }

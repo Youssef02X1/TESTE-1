@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitrine Sneakers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation latérale -->
+  <nav id="side-nav">
+    <button id="menu-btn">☰</button>
+    <ul id="menu">
+      <li><a href="#home">🏠Accueil</a></li>
+      <li><a href="#products">👟Produits</a></li>
+      <li><a href="#order">🛒Commande</a></li>
+    </ul>
+  </nav>
+
+  <!-- En-tête avec vidéo -->
+  <header id="home">
+    <video autoplay muted loop playsinline>
+      <source src="img/94e902b804bbd5c1c86e9d2414871fa9.mp4" type="video/mp4">
+      Votre navigateur ne supporte pas la vidéo.
+    </video>
+    <div class="overlay">
+      <h1>Sneak-n-Style</h1>
+      <p>by YOUSSEF</p>
+    </div>
+  </header>
+
+    <div class="blue-bar">
+    <img src="img/Logo Youssef og .png" alt="mon logo" class="logo">
+  </div>
+
+  <div class="description">
+    <h2>Sneak&Style est votre site vitrine  de sneakers et de vetements tout de tres bonne qualité avec des des reduction</h2>
+  </div>
+
+  <!-- Produits -->
+  <section id="products" class="products">
+    <h3>Nos Produits</h3>
+    <div class="grid">
+      <div class="product" data-name="Sneaker 1">
+        <img src="img/Christian_Dior_Men_s_Sneakers__250_00-removebg-preview.png" alt="Sneaker 1">
+        <p>Sneaker 1</p>
+        <div class="gallery">
+          <img src="img/dior_b22-removebg-preview.png" alt="">
+          <img src="img/Dior_Men_s_Trainers__480_00-removebg-preview.png" alt="">
+        </div>
+      </div>
+      <div class="product" data-name="Sneaker 2">
+        <img src="img/WhatsApp_Image_2025-08-16_à_18.58.16_4509dbdc-removebg-preview.png" alt="Sneaker 2">
+        <p>Sneaker 2</p>
+        <div class="gallery">
+          <img src="img/WhatsApp_Image_2025-08-16_à_18.58.17_a0063e48-removebg-preview.png" alt="">
+          <img src="img/WhatsApp_Image_2025-08-16_à_18.58.18_04926430-removebg-preview.png" alt="">
+        </div>
+      </div>
+      <div class="product" data-name="Sneaker 3">
+        <img src="img/WhatsApp_Image_2025-08-18_à_14.29.16_175b9730-removebg-preview.jpg" alt="Sneaker 3">
+        <p>Sneaker 3</p>
+        <div class="gallery">
+          <img src="img/WhatsApp_Image_2025-08-18_à_14.29.18_c9968ca8-removebg-preview.jpg" alt="">
+          <img src="img/WhatsApp_Image_2025-08-18_à_14.29.19_df936108-removebg-preview.jpg" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulaire commande -->
+  <section id="order" class="order">
+    <h2>Passer une commande</h2>
+    <form id="order-form">
+      <input type="text" name="name" placeholder="Votre nom" required>
+      <input type="text" name="product" placeholder="Nom du produit" required>
+      <textarea name="address" placeholder="Adresse de livraison et numero de téléphone" required></textarea>
+      <button type="submit">Commander</button>
+      <a id="whatsapp-btn" target="_blank">Commander via WhatsApp</a>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Suivez-nous</p>
+    <a href="https://www.tiktok.com/@youssxf_02?is_from_webapp=1&sender_device=pc" target="_blank">🎵TikTok</a> | 
+    <a href="https://www.instagram.com/sneaknstyle_byyoussef?igsh=MWx5dHFueW55a2g2Mw%3D%3D&utm_source=qr" target="_blank">📸Instagram</a>
+  </footer>
+
+  <!-- Modal -->
+  <div id="product-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3 id="modal-title"></h3>
+      <div id="modal-gallery" class="modal-gallery"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
